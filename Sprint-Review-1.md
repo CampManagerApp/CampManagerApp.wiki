@@ -5,7 +5,7 @@ adaptations.
 |---|
 | 31/10/2022 |
 
-## Sprint team member
+## Sprint team members
 | Team member  | Role  |  
 |---|---|
 | Jordi Lazo |  Developer |
