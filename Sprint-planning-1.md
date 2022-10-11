@@ -1,9 +1,9 @@
+The primary objective of a sprint review is to improve the product
 ## Time frame
 
 |Start date|End date|
 |---|---|
 |04/10/2022|31/10/2022|
-The primary objective of a sprint review is to improve the product.
 
 ## Sprint team members
 
