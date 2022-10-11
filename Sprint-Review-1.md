@@ -1,5 +1,5 @@
-## Details
-| Review date |
+## Review date
+| Date |
 |---|
 | 31/10/2022 |
 
