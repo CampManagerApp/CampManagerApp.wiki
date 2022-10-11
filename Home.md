@@ -1,5 +1,22 @@
-Welcome to the CampManagerApp wiki!
+# [ICT Project: Development and Implementation](http://guiadocent.udl.cat/pdf/en/103086)
 
-This is the wiki
+##  Sprint Planning
 
-[Pagine](https://github.com/CampManagerApp/CampManagerApp/wiki/Subpage)
+[Sprint Planning 1](sprint%20planning%201)
+
+##  Sprint Review
+
+[Sprint Review 1](sprint%20review%201)
+
+
+##  Sprint Prospective
+
+[Sprint Retrospective 1](sprint%20retrospective%201)
+
+## Meetings
+
+[Meeting 1](Meeting%201)
+
+## Media
+
+[UML diagram](uml_diagram)
