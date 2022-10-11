@@ -33,7 +33,7 @@ After several team meetings we have come to the conclusion that our first sprint
 So we have proposed to complete all the user stories belonging to the section 1 Log In and Sign Up, 2 Superadmin and 3 Admin of the official documentation durint this first sprint. So the product backlogs are as follows:
 
 | Task  |  Team member |  Time estimated |
-|---|---|
+|---|---|---|
 | 1.0: The superadmin must log in in the system  | Alejandro Calvera | 12h |
 | 1.1: The user must log in in to the system | Jordi Lazo | 8h |
 | 1.3: The user must choose which organisation profile do they want to access |  Joel Aumedes| 6h |
