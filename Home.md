@@ -26,7 +26,7 @@
 
 [Sprint Retrospective 3](sprint%20retrospective%203)
 -->
-## Meetings
+## Daily Scrum
 
 [Daily Scrum 1](daily%20scrum%201)
 
