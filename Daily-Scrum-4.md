@@ -15,11 +15,11 @@ The purpose of the Daily Scrum is to inspect progress toward the Sprint Goal and
 ## Meeting
 | Team member  | Progress  |  Problem |
 |---|---|---|
-| Jordi Lazo |  We continue working on the idea of the project | None |
-| Alejandro Clavera |  We continue working on the idea of the project | None |
-| Joel Aumedes|  We continue working on the idea of the project | None | 
-| Carlos Isaac |  We continue working on the idea of the project | None |
+| Jordi Lazo |  Working on User Stories | None |
+| Alejandro Clavera |  Working on User Stories | None |
+| Joel Aumedes|  Working on User Stories | None | 
+| Carlos Isaac |  Working on User Stories | None |
 
 ## Notes
-* The next step is transforming requirements into User Stories and Use Cases to transform into the Project Backlog
-* Discussion relating management tools, final conclusion is, on October 10, 2022 5:00 PM , ask for documentation necessities to choose between zenhub, notion and/or google drive
+* All user stories have been redacted, must be revised in order to avoid duplicates and to be faithful to the original idea.
+* Once revised, add them to the product backlog with their priorities and also choose which technologies to use. Then, do sprint planning and start sprint.
