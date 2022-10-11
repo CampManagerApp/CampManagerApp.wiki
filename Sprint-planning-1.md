@@ -27,7 +27,7 @@ After several team meetings we have come to the conclusion that our first sprint
 * We will generate the necessary documentation for the first sprint.
 * We will design the architecture of the application.
 
-* ## Product backlog
+## Product backlog
 
 So we have proposed to complete all the user stories belonging to the section 4.1 Log In and Sign Up, 4.2 Superadmin and 4.3 Admin of the official documentation durint this first sprint. So the product backlogs are as follows:
 
