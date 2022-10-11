@@ -20,5 +20,5 @@ The purpose of the Daily Scrum is to inspect progress toward the Sprint Goal and
 | Joel Aumedes|  We continue working on the idea of the project | None | 
 | Carlos Isaac |  We continue working on the idea of the project | None |
 
-## Agenda
+## Notes
 * First daily scrum of the team. We are thinking about how we are going to develop the idea we have to create the project.
