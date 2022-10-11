@@ -1,31 +1,40 @@
 ## Details
-| Date |
+| Review date |
 |---|
-| 21/10/2022 |
+| 31/10/2022 |
 
-## Sprint team memebers
-
-| Assistant  | Role  |  
+## Sprint team member
+| Team member  | Role  |  
 |---|---|
 | Jordi Lazo |  Developer |
-| Didac Colominas |  Scrum Master |
+| Alejandro Clavera |  Developer |
+| Joel Aumedes|  Scrum master|
+| Carlos Isaac |  Developer |
 
 ## Completed tasks
-| Task  | Member  |  Completed | Time |
-|---|---|---|---|
-| Read official documentation and manuals of the components  | Jordi Lazo | Yes | 4h |
-| Install and set up arduino IDE | Jordi Lazo | Yes | 4h |
-| Configure and connect components |  Didac Colominas | Yes | 4h |
-| Search for the necessary libraries to be able to test the components |  Didac Colominas | Yes | 4h |
-| Write the code to be able to read with the heart rate sensor | Jordi Lazo | Yes | 4h |
+| Task  | Team member |  Completed | Time estimated | Time logged |
+|---|---|
+| 1.0: The superadmin must log in in the system  | Alejandro Calvera | Yes | 6h | 12h |
+| 1.1: The user must log in in to the system | Jordi Lazo | Yes | 6h | 12h |
+| 1.3: The user must choose which organisation profile do they want to access |  Joel Aumedes | Yes | 6h | 12h |
+| 1.4: The user can also select an option “add organisation” to add an organisation profile to their account |  Carlos Isaac | Yes | 6h | 12h | 
+| 1.5: The user must sign up into the system | Alejandro Calvera | Yes | 6h | 12h |
+| 1.6: All users must log out of the system |  Jordi Lazo | Yes | 6h | 12h |
+| 2.0: The superadmin must be able to create a new organisation | Joel Aumedes | Yes | 6h | 12h |
+| 2.1: The superadmin must be able to see the list of the organisations created |  Carlos Isaac | Yes | 6h | 12h |
+| 3.0: The admin must be able to see the list of the members of the organisation | Alejandro Clavera | Yes | 6h | 12h |
+| 3.1: The admin must be able to add new members to the organisation |  Jordi Lazo | Yes | 6h | 12h |
+| 3.2: The admin must be able to see the information and role of the members to the organisation | Joel Aumedes | Yes | 6h | 12h |
+| 3.3: The admin must be able to update the information and role of the members to the organisation | Carlos Isaac | Yes | 6h | 12h |
+| 3.4: The admin must be able to delete a member of the organisation | Jordi Lazo | Yes | 6h | 12h |
 
-## Review
-1. We are working great as a team.
-2. We are meeting the goals.
+## Agenda
+* We have completed all the task.
+* We have not completed some task.
 
 ## Product backlog
 
-| Task  | Member  |  
+| Task  | Team member |  
 |---|---|
 | New things to be done  | Jordi Lazo |
 | New things to be done | Jordi Lazo |
