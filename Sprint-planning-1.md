@@ -1,4 +1,4 @@
-The primary objective of a sprint review is to improve the product
+Sprint Planning is an event in scrum that defines what can be delivered in the upcoming sprint and how that work will be achieved.
 ## Time frame
 
 |Start date|End date|
