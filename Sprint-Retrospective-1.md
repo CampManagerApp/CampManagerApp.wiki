@@ -15,7 +15,7 @@
 ## Retrospective Overview 
 
 | Team member |  Issue found |
-|---|---|---|
+|---|---|
 | Jordi Lazo | I think we should use Visual Studio Code instead IntelliJ IDEA |
 | Alejandro Clavera | I think we should use Visual Studio Code instead IntelliJ IDEA |
 | Joel Aumedes| I think we should use Visual Studio Code instead IntelliJ IDEA |
