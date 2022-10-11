@@ -20,7 +20,7 @@ The purpose of the Daily Scrum is to inspect progress toward the Sprint Goal and
 | Joel Aumedes|  We continue working on the idea of the project | None | 
 | Carlos Isaac |  We continue working on the idea of the project | None |
 
-## Agenda
+## Notes
 * After speaking with the product owner we have decided to change the focus of the application. Now we will focus the application on organizations so that they can take advantage of our features.
 * We have changed the original name of the app from TimeChartApp to CampManagerApp.
 * We continue to develop ideas for our project.
