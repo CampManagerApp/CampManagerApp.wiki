@@ -31,7 +31,7 @@
 [Daily Scrum 1](daily%20scrum%201)
 
 [Daily Scrum 2](daily%20scrum%202)
-<!---
+
 [Daily Scrum 3](daily%20scrum%203)
 
 [Daily Scrum 4](daily%20scrum%204)
@@ -39,7 +39,7 @@
 [Daily Scrum 5](daily%20scrum%205)
 
 [Daily Scrum 6](daily%20scrum%206)
--->
+
 ## Media
 
 [UML diagram](uml_diagram)
