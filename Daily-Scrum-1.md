@@ -2,7 +2,7 @@ The purpose of the Daily Scrum is to inspect progress toward the Sprint Goal and
 ## Date
 | Date | Hour |
 |---|---|
-| 04/10/2022 | 17:30h - 18:10h |
+| 04/10/2022 | 18:10h - 20:00h |
 
 ## Sprint team members
 | Team member  | Role  |  
