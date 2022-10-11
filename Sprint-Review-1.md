@@ -28,15 +28,6 @@
 | 3.3: The admin must be able to update the information and role of the members to the organisation | Carlos Isaac | Yes | 6h | 12h |
 | 3.4: The admin must be able to delete a member of the organisation | Jordi Lazo | Yes | 6h | 12h |
 
-## Agenda
+## Feedback
 * We have completed all the task.
 * We have not completed some task.
-
-## Product backlog
-
-| Task  | Team member |  
-|---|---|
-| New things to be done  | Jordi Lazo |
-| New things to be done | Jordi Lazo |
-| New things to be done |  Didac Colominas |
-| New things to be done |  Didac Colominas | 
