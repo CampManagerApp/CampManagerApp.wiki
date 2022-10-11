@@ -1,3 +1,5 @@
+The purpose of the Sprint Retrospective is to plan ways to increase quality and effectiveness.
+
 ## Retrospective date
 | Date |
 |---|
