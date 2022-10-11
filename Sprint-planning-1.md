@@ -30,7 +30,7 @@ After several team meetings we have come to the conclusion that our first sprint
 
 ## Product backlog
 
-So we have proposed to complete all the user stories belonging to the section 4.1 Log In and Sign Up, 4.2 Superadmin and 4.3 Admin of the official documentation durint this first sprint. So the product backlogs are as follows:
+So we have proposed to complete all the user stories belonging to the section 1 Log In and Sign Up, 2 Superadmin and 3 Admin of the official documentation durint this first sprint. So the product backlogs are as follows:
 
 | Task  | Team member |  
 |---|---|
