@@ -4,7 +4,7 @@
 
 [Sprint Planning 1](sprint%20planning%201)
 
-[Sprint Planning 2](sprint%20planning%202)
+([Sprint Planning 2](sprint%20planning%202))
 
 [Sprint Planning 3](sprint%20planning%202)
 
