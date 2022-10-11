@@ -1,4 +1,4 @@
-Sprint Planning is an event in scrum that defines what can be delivered in the upcoming sprint and how that work will be achieved.
+Sprint Planning is an event that defines what can be delivered in the upcoming sprint and how that work will be achieved.
 ## Time frame
 
 |Start date|End date|
