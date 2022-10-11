@@ -1,0 +1,16 @@
+## Date
+| Date | Hour |
+|---|---|
+| 06/10/2022 | 17:30h - 18:10h |
+
+## Sprint team members
+| Team member  | Role  |  
+|---|---|
+| Jordi Lazo |  Developer |
+| Alejandro Clavera |  Developer |
+| Joel Aumedes|  Scrum master|
+| Carlos Isaac |  Developer |
+
+## Review
+* The next step is transforming requirements into User Stories and Use Cases to transform into the Project Backlog
+* Discussion relating management tools, final conclusion is, on October 10, 2022 5:00 PM , ask for documentation necessities to choose between zenhub, notion and/or google drive
