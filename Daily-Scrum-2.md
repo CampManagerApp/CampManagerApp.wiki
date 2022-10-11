@@ -1,3 +1,4 @@
+The purpose of the Daily Scrum is to inspect progress toward the Sprint Goal and adapt the Sprint Backlog as necessary, adjusting the upcoming planned work.
 ## Date
 | Date | Hour |
 |---|---|
