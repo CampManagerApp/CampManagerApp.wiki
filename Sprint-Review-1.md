@@ -1,3 +1,5 @@
+The purpose of the Sprint Review is to inspect the outcome of the Sprint and determine future
+adaptations. 
 ## Review date
 | Date |
 |---|
