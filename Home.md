@@ -1,5 +1,5 @@
 markdown: kramdown
-# [ICT Project: Development and Implementation](http://guiadocent.udl.cat/pdf/en/103086){:target="_blank"}
+# [ICT Project: Development and Implementation](http://guiadocent.udl.cat/pdf/en/103086){target="_blank"}
 <a href="https://guiadocent.udl.cat/pdf/en/103086" target="_blank"> ICT Project: Development and Implementation </a>
 
 
