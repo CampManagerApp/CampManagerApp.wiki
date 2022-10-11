@@ -13,7 +13,7 @@
 
 ## Completed tasks
 | Task  | Team member |  Completed | Time estimated | Time logged |
-|---|---|
+|---|---|---|---|---|
 | 1.0: The superadmin must log in in the system  | Alejandro Calvera | Yes | 6h | 12h |
 | 1.1: The user must log in in to the system | Jordi Lazo | Yes | 6h | 12h |
 | 1.3: The user must choose which organisation profile do they want to access |  Joel Aumedes | Yes | 6h | 12h |
