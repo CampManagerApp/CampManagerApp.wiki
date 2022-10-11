@@ -1,23 +1,27 @@
-## Details
+## Retrospective date
 | Date |
 |---|
-| 21/10/2022 |
+| 31/10/2022 |
 
 ## Sprint team members
 
-| Assistant  | Role  |  
+| Team member  | Role  |  
 |---|---|
 | Jordi Lazo |  Developer |
-| Didac Colominas |  Scrum Master |
+| Alejandro Clavera |  Developer |
+| Joel Aumedes|  Scrum master|
+| Carlos Isaac |  Developer |
 
 ## Retrospective Overview 
 
-| Team Member  | Issue found  |  
-|---|---|
-| Jordi Lazo | Some upgrade? |   
-| Didac Colomines |  Some upgrade? |
+| Team member |  Issue found |
+|---|---|---|
+| Jordi Lazo | I think we should use Visual Studio Code instead IntelliJ IDEA |
+| Alejandro Clavera | I think we should use Visual Studio Code instead IntelliJ IDEA |
+| Joel Aumedes| I think we should use Visual Studio Code instead IntelliJ IDEA |
+| Carlos Isaac | I think we should use Visual Studio Code instead IntelliJ IDEA |
 
-## Restrospective Actions
+## Restrospective actions
 
 | Action  | Description |  
 |---|---|
