@@ -39,7 +39,3 @@
 [Daily Scrum 5](daily%20scrum%205)
 
 [Daily Scrum 6](daily%20scrum%206)
-
-## Media
-
-[UML diagram](uml_diagram)
