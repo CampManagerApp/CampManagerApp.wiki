@@ -2,7 +2,7 @@ The purpose of the Daily Scrum is to inspect progress toward the Sprint Goal and
 ## Date
 | Date | Hour |
 |---|---|
-| 11/10/2022 | 18:10h - 20:00h |
+| 13/10/2022 | 17:30h - 18:10h |
 
 ## Sprint team members
 | Team member  | Role  |  
@@ -10,17 +10,16 @@ The purpose of the Daily Scrum is to inspect progress toward the Sprint Goal and
 | Jordi Lazo |  Developer |
 | Alejandro Clavera |  Developer |
 | Joel Aumedes|  Scrum master|
-| Carlos Isaac |  Developer |
 
 ## Meeting
 | Team member  | Progress  |  Problem |
 |---|---|---|
-| Jordi Lazo |  Working on User Stories | None |
-| Alejandro Clavera |  Preparing the docker set up for front-end and back-end| None |
-| Joel Aumedes|  Preparing the set up for the database | None | 
-| Carlos Isaac |  Working on User Stories | None |
+| Jordi Lazo | Assigned tasks to start working on the project | None |
+| Alejandro Clavera | Assigned tasks to start working on the project | None |
+| Joel Aumedes| Assigned tasks to start working on the project | None | 
+| Carlos Isaac | Assigned tasks to start working on the project | None |
 
 ## Notes
-* We are trying to deploy the front-end and back-end in our docker.
-* The SQL database has been designed.
-* The issues on Zenhub has been assigned a priority and estimated time.
+* Alejandro and Jordi have finished setting up the development environment, including dockers, datasources,…
+* All priorities and estimated duration for tasks has been added to Zenhub.
+* Now the team is ready to start assigning developers to tasks, but not before designing a small prototype of the frontend.
