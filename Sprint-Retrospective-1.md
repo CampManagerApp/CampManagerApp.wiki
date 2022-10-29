@@ -24,7 +24,6 @@ The purpose of the Sprint Retrospective is to plan ways to increase the process 
 
 ## Restrospective actions
 
-| Action  | Description |  
-|---|---|
-| Action 1 | Revisar els fitxers relacionats amb les notificacions |   
-| Action 2 | Revisar els fitxers relacionats amb la pàgina de detall del llibre |
+## Comments
+
+This was the first approach to be able to define the tasks in the product backlog. However, during the first sprint it was concluded that it was not the most optimal way. Due to the fact that initially it was decided to create 1 product backlog item for each user story and when executed and developed the issues, it caused an excess of work for each member. The user stories were not developed correctly. They were created very dense and filled with many hours of work and consequently could cause stress in the team members. In addition, each of these user stories involved back and front tasks at the same time. 
