@@ -9,6 +9,7 @@ The purpose of the Daily Scrum is to inspect progress toward the Sprint Goal and
 |---|---|
 | Carlos Isaac |  Developer |
 | Alejandro Clavera |  Developer |
+| Jordi Lazo |  Developer |
 | Joel Aumedes|  Scrum master|
 
 ## Meeting
