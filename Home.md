@@ -47,3 +47,7 @@
 [Daily Scrum 9](daily%20scrum%209)
 
 [Daily Scrum 10](daily%20scrum%2010)
+
+[Daily Scrum 11](daily%20scrum%2011)
+
+[Daily Scrum 12](daily%20scrum%2012)
