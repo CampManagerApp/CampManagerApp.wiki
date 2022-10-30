@@ -32,6 +32,11 @@ adaptations.
 | 3.3: The admin must be able to update the information and role of the members to the organisation | Carlos Isaac | 75% | 6h | 4h |
 | 3.4: The admin must be able to delete a member of the organisation | Jordi Lazo | 75% | 4h | 4h |
 
+## Time logged
+| Total time estimated | Total time logged |  
+|---|---|
+| 93h | 89h |
+
 ## Feedback
 * We have completed all the task.
 * We have not completed some task.
