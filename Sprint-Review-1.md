@@ -14,11 +14,11 @@ adaptations.
 | Carlos Isaac |  Developer |
 
 ## Completed tasks
-| Task  | Team member |  Completed | Time estimated | Time logged |
+| Task  | Team member |  Completed | Time estimated | Time logged (person) |
 |---|---|---|---|---|
-| 1.0: The superadmin must log in in the system  | Alejandro Calvera | Yes | 12h | 12h |
-| 1.1: The user must log in in to the system | Jordi Lazo | Yes | 8h | 12h |
-| 1.3: The user must choose which organisation profile do they want to access |  Joel Aumedes | Yes | 6h | 12h |
+| 1.0: The superadmin must log in in the system  | Alejandro Clavera Jordi Lazo | 100% | 12h | 12h |
+| 1.1: The user must log in in to the system | Jordi Lazo | 100% | 8h | 12h |
+| 1.3: The user must choose which organisation profile do they want to access | Carlos Isaac | 25% | 6h |3h |
 | 1.4: The user can also select an option “add organisation” to add an organisation profile to their account |  Carlos Isaac | Yes | 8h | 12h | 
 | 1.5: The user must sign up into the system | Alejandro Calvera | Yes | 12h | 12h |
 | 1.6: All users must log out of the system |  Jordi Lazo | Yes | 5h | 12h |
