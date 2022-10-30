@@ -38,11 +38,9 @@ adaptations.
 | 93h | 89h |
 
 ## Feedback
-* We have completed all the task.
-* We have not completed some task.
+* We have completed 7 tasks at 100%.
+* We have not completed some task at 100%
 
-## Product Backlog
-After finishing the sprint review the following product backlog will be added or modified:
-| Task  | Team member |  
-|---|---|
-| 1.0: The superadmin must log in in the system  | Alejandro Calvera |
+## What to do next
+* We must finish the rest of task.
+* We will split the issues better.
