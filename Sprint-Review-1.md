@@ -33,10 +33,11 @@ adaptations.
 | 3.4: The admin must be able to delete a member of the organisation | Jordi Lazo | 75% | 4h | 4h |
 
 ## Time logged
+<center>
 | Total time estimated | Total time logged |  
 |---|---|
 | 93h | 89h |
-
+</center>
 ## Feedback
 * We have completed all the task.
 * We have not completed some task.
