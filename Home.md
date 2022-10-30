@@ -26,5 +26,5 @@
 
 [Sprint Retrospective 3](sprint%20retrospective%203)
 -->
-## Daily Scrum
+## Daily Scrums
 [Daily Scrums](daily%20scrums)
