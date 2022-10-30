@@ -39,3 +39,11 @@
 [Daily Scrum 5](daily%20scrum%205)
 
 [Daily Scrum 6](daily%20scrum%206)
+
+[Daily Scrum 7](daily%20scrum%207)
+
+[Daily Scrum 8](daily%20scrum%208)
+
+[Daily Scrum 9](daily%20scrum%209)
+
+[Daily Scrum 10](daily%20scrum%2010)
