@@ -20,7 +20,7 @@ The purpose of the Daily Scrum is to inspect progress toward the Sprint Goal and
 | Alejandro Clavera | Working on front-end and back-end | None |
 | Joel Aumedes| Developing endpoints | None | 
 | Carlos Isaac | Working on front-end | None |
-| Carlos Isaac | Working on power point presentation | None |
+| Fadil | Working on power point presentation | None |
 
 ## Notes
 * Joel has been working on some backend errors and endpoints, and then on the Project Cost Documentation part. Now he will work on transcribing all coding issues to Notion so the Gantt chart can be created.
