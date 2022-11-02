@@ -11,8 +11,9 @@ Sprint Planning is an event that defines what can be delivered in the upcoming s
 |---|---|
 | Jordi Lazo |  Developer |
 | Alejandro Clavera |  Developer |
-| Joel Aumedes|  Scrum master|
+| Joel Aumedes|  Developer |
 | Carlos Isaac |  Developer |
+| Fadil | Scrum master |
 
 ## Agenda
 
