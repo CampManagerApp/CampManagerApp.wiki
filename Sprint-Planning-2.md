@@ -3,7 +3,7 @@ Sprint Planning is an event that defines what can be delivered in the upcoming s
 
 |Start date|End date|
 |---|---|
-|03/10/2022|31/10/2022|
+|02/11/2022|30/11/2022|
 
 ## Sprint team members
 
