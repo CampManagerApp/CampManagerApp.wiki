@@ -17,17 +17,9 @@ Sprint Planning is an event that defines what can be delivered in the upcoming s
 
 ## Agenda
 
-After several team meetings we have come to the conclusion that our first sprint will try to reach the following points:
-* We will have to prepare the necessary virtual environment through docker to be able to run the application on any computer.
-* We will divide the project into two docker virtual machines one for the front-end and one for the back-end.
-* We will design the Entity–relationship model for our database.
-* We will create and add the necessary user stories for the first sprint and add them to the product backlog.
-* We will design the class diagram of the entire application.
-* We will define the functional and non-functional requirements of our application.
-* We will define what technologies and tools we will use to design the application.
-* We will add the user stories in the Zenhub application and estimate the time that each issue will take us.
-* We will generate the necessary documentation for the first sprint.
-* We will design the architecture of the application.
+During this sprint we reorganized the issues. We thought it would be better to divide them up so that we could get a clear picture of the work to be done. We then divided them into three main categories: Front-End, Back-End & Integration. This allowed us to better distribute the work and to target the problems that we could encounter.
+
+The vast majority of these issues have therefore been divided into the 3 categories we have discussed. Some of the items requiring special treatment were not divided and others were treated after the division had taken place.
 
 ## Product backlog
 
