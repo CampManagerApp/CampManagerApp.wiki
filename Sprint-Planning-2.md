@@ -23,8 +23,6 @@ The vast majority of these issues have therefore been divided into the 3 categor
 
 ## Product backlog
 
-So we have proposed to complete all the user stories belonging to the section 1 Log In and Sign Up, 2 Superadmin and 3 Admin of the official documentation durint this first sprint. So the product backlogs are as follows:
-
 | Task  |  Team member |  Time estimated |
 |---|---|---|
 | 1.3: The user must choose which organisation profile do they want to access (front-end) | Carlos Isaac | 6h |
