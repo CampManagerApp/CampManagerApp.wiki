@@ -40,7 +40,7 @@ adaptations.
 ## Time logged
 | Total time estimated | Total time logged |  
 |---|---|
-| 92h | -h |
+| 185h | 158h |
 
 ## Feedback
 
