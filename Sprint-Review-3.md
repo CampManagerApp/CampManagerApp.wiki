@@ -43,6 +43,8 @@ adaptations.
 | 393h | 145h |
 
 ## Feedback
-
+| Total time estimated | Total time logged |  
+|---|---|
+| 579h | 323h |
 
 ## What to do next
