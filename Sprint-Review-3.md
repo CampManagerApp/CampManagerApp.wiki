@@ -47,4 +47,16 @@ adaptations.
 |---|---|
 | 579h | 323h |
 
+| Total issues |  
+|---|
+| 70 |
+
+| Total issues closed |  
+|---|
+| 32 |
+
+| Total not closed |  
+|---|
+| 38 |
+
 ## What to do next
